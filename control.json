@@ -1,2 +1,5 @@
-"status": "off",
-```[span_2](start_span)[span_2](end_span)
+{
+  "status": "off",
+  "message": "عذراً، التطبيق مغلق حالياً للصيانة",
+  "update_url": "https://example.com"
+}
